@@ -1,0 +1,503 @@
+body {
+    overflow-x: hidden;
+    padding: 0;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    text-decoration: none;
+}
+
+.btn {
+    padding: 15px 35px;
+    background: linear-gradient(to left, #9370DB, #FFD700);
+    border-radius: 30px;
+    color: #fff;
+    font-size: 18px;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    color: #fff;
+    background-color: #000000;
+    padding: 0 15px;
+}
+
+header {
+    display: block;
+    background-color: #00000000;
+}
+
+header nav {
+    width: 100%;
+    max-width: 1100px;
+    /* لضمان عرض أفضل على الشاشات الكبيرة */
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 100;
+}
+
+.logo a {
+    font-size: 30px;
+    font-weight: bold;
+    background: linear-gradient(to left, #9370DB, #FFD700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.nav-links a {
+    color: #fff;
+    margin-left: 50px;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(to left, #9370DB, #FFD700);
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.menu-icon {
+    display: none;
+    /* إخفاء الأيقونة على سطح المكتب */
+    font-size: 25px;
+    cursor: pointer;
+    color: #fff;
+    position: absolute;
+    /* تثبيت الأيقونة */
+    top: 30px;
+    right: 20px;
+    z-index: 101;
+    /* التأكد من أنها فوق باقي الع*/
+}
+
+.fa-times {
+    position: fixed;
+    top: 30px;
+    right: 20px;
+    z-index: 101;
+}
+
+/* ____________________________________ */
+.content {
+    height: 30px;
+    padding-top: 50px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.content h1 {
+    color: #fff;
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+.content span {
+
+    background: linear-gradient(to left, #133C59, #E9A6B6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 50px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+.content p {
+    color: #fff;
+    margin-top: 50px;
+    margin-bottom: 40px;
+    line-height: 1.5;
+
+}
+
+.hero-img {
+    padding-top: 15px;
+    background-color: black;
+    border-radius: 10px;
+}
+
+.hero-img img {
+    width: 380px;
+}
+
+
+.soial-links {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    right: 20px;
+    flex-direction: column;
+    /* هاذا يخلي الايقونات فوق بعض*/
+    gap: 25px;
+    text-align: center;
+}
+
+.soial-links a {
+    color: #fff;
+    font-size: 22px;
+    transition: 0.4s;
+
+}
+
+.soial-links a:hover {
+    transform: scale(1.3);
+    /* هاذا زي الانبثاق*/
+}
+
+.soial-links span {
+    color: #fff;
+    font-weight: 500;
+    transform: rotate(90deg);
+    margin-bottom: 40px;
+}
+
+/* about content  */
+#about .container {
+    /* max-width: 1100PX; */
+
+    margin: auto;
+    background-color: rgb(228, 228, 228);
+}
+
+#about {
+    /* height: 80vh; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000;
+
+}
+
+#about .title {
+    text-align: center;
+    margin-top: 1rem;
+    margin-bottom: 4rem;
+}
+
+#about h2 {
+    font-size: 50px;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}
+
+
+#about .title p {
+    text-align: center;
+    font-size: 50px;
+    color: #000000;
+    font-weight: 600;
+}
+
+#about .about-content {
+    margin: 3rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+#about .about-content img {
+    width: 440px;
+}
+
+
+#about .about-content p {
+    color: #9a9a9a;
+    margin-right: 7rem;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.btn-secondery {
+    color: #fff;
+    background: #e4b95b;
+    margin-top: 2rem;
+    transition: 4s;
+}
+
+.btn-secondery:hover {
+    background: black;
+}
+
+/* <!-- gallery start--> */
+
+/* gallery start*/
+#gallery .img-gallery img {
+    width: 280px;
+    height: 200px;
+    border-radius: 19px;
+    margin: 20px;
+    opacity: 0.8;
+
+}
+
+#gallery .img-gallery img:hover {
+    opacity: 1;
+}
+
+#gallery {
+    background: #000000;
+    padding: 8rem 0 6rem;
+}
+
+#gallery h2 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.fa-bars {}
+
+#gallery .img-gallery {
+    height: 700px;
+    display: flex;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+
+/* footer start */
+
+#footer .footer-top {
+
+    padding: 2rem 4rem;
+    background: linear-gradient(to left, #9370DB, #FFD700);
+    color: #fff;
+}
+
+#footer .footer-top .row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    justify-content: space-between;
+    text-align: center;
+    gap: 3rem;
+}
+
+#footer .footer-top .row .cloum h3 {
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+#footer .footer-top .row .cloum p {
+    width: 400px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+#footer .footer-top .row .cloum ul li {
+    margin: 10px 0;
+    text-align: center;
+    list-style: none;
+}
+
+#footer .footer-top .row .cloum ul li i {
+    margin-right: 10px;
+}
+
+#footer .footer-top .row .cloum ul li a {
+    color: linear-gradient(to left, #133C59, #080204);
+
+}
+
+#footer #copyright {
+    background-color: #333333;
+    padding: 30px 0;
+    text-align: center;
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+#footer .copyright,
+p,
+a {
+    color: #fff;
+}
+
+
+@media(max-width: 768px) {
+
+    /* عرض الأيقونة وإخفاء الروابط */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.95);
+        justify-content: center;
+        align-items: center;
+        transform: translateX(100%);
+        transition: transform 0.4s ease-in-out;
+    }
+
+    .nav-links.active {
+        display: flex;
+        transform: translateX(0);
+    }
+
+    .nav-links a {
+        margin: 20px 0;
+        font-size: 24px;
+        color: #fff;
+    }
+
+    .menu-icon {
+        display: block;
+
+        /* عرض الأيقونة على الأجهزة الصغيرة */
+    }
+
+    /* إخفاء عناصر أخرى على الأجهزة الصغيرة */
+    .hero-img,
+    .soial-links {
+        display: none;
+    }
+
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    #about {
+        height: auto;
+        padding: rem 2rem;
+    }
+
+    #about .about-content p {
+        margin-right: 2rem;
+    }
+
+    #about .about-content img {
+        margin-top: 2rem;
+        width: auto;
+    }
+
+
+    .content h1 {
+        font-size: 18px;
+    }
+
+    .content p {
+        font-size: 14px;
+    }
+
+    .content span {
+        font-size: 20px;
+    }
+
+    .btn {
+        padding: 10px 30px;
+        border-radius: 25px;
+        font-size: 14px;
+    }
+
+    #about .about-content {
+        flex-direction: column;
+    }
+
+    .hero-img {
+        display: none;
+    }
+
+    .soial-links {
+        display: none;
+    }
+
+    .soial-links {
+        display: none;
+    }
+
+    .soial-links span {
+        display: none;
+    }
+
+    /* <!-- gallery start--> */
+
+    #gallery {
+        flex-direction: row;
+        background: #000000;
+        padding: auto;
+        height: 90%;
+        overflow: hidden;
+    }
+
+    #gallery .img-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        width: auto;
+        height: 90%;
+        border-radius: 19px;
+        margin: 10px;
+        opacity: 0.8;
+
+    }
+
+    #gallery .img-gallery img {
+        width: 150px;
+        height: 200px;
+    }
+
+    /* Responsive animations for screen size below 600px */
+    .hero-text h1 {
+        font-size: 24px;
+        /* Adjust font size */
+        animation-delay: 0.2s;
+        /* Stagger the animations */
+    }
+
+    .hero-text span {
+        font-size: 20px;
+        /* Adjust font size */
+        animation-delay: 0.4s;
+        /* Stagger the animations */
+    }
+
+    .hero-text p {
+        font-size: 16px;
+        /* Adjust font size */
+        animation-delay: 0.6s;
+        /* Stagger the animations */
+    }
+
+    .hero-img img {
+        width: 100%;
+        /* Make image responsive */
+        animation-delay: 0.8s;
+        /* Stagger the animations */
+    }
+}
